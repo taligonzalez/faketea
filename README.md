@@ -1,15 +1,3 @@
-# faketea
-TAMU CSCE 331 Project 3 Boba Tea Point Of Sales System
-
-
-## Step to run the project
-
-### 1. Please make sure that you already have [Node.js](https://nodejs.org/en/download/) installed in your local machine
-
-### 2. `npm install` or `npm i`
-### 3. `npm run dev`
-Start the project.
-
 # TAMU-CSCE-331 Foundations of Software Engineering Project 3 Point of Sales Web Application
 
 
@@ -21,7 +9,8 @@ This program is a Point Of Sales (POS) web application for a fictional boba tea 
 
 The system has 4 main interfaces: Kiosk, Cashier, Manager, and Kitchen. This system also includes built-in accommodadtions in the kiosk for 3 accessibility personas.
 
-The website was hosted on Render but is currently unavailable. A demo video of the project is available in the repository.
+> [!NOTE]
+>The website was hosted on Render but is currently unavailable. A demo video of the project is available in the repository.
 
 ## Background
 For this project, we were required to accommodate 3 accessibility personas. Our accessibility personas were:
