@@ -1,4 +1,4 @@
-# TAMU-CSCE-331 Foundations of Software Engineering Project 3 Point of Sales Web Application
+# TAMU-CSCE-331 Foundations of Software Engineering Project 3 <br>Point of Sales Web Application
 
 
 ## Description
