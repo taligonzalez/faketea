@@ -1,0 +1,41 @@
+{
+  "name": "faketea-pos",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w frontend && npm run build -w backend",
+    "start": "npm run start -w backend",
+    "renderpage": "concurrently \"npm run renderpage -w backend\" \"npm run renderpage -w frontend\"",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "license": "ISC",
+  "author": "",
+  "homepage": "https://github.com/CSCE-331-Fall-2026-901-912/squad_94_project_3#readme",
+  "bugs": {
+    "url": "https://github.com/CSCE-331-Fall-2026-901-912/squad_94_project_3/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CSCE-331-Fall-2026-901-912/squad_94_project_3.git"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "protobufjs@7.6.6": true
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "chart.js": "^4.6.1",
+    "express": "^5.3.0",
+    "react-chartjs-2": "^5.3.1",
+    "vite": "^8.3.8"
+  }
+}

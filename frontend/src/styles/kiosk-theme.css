@@ -1,0 +1,20 @@
+/* Kiosk color palette. Scoped to the kiosk screen roots so cashier/manager screens keep their own colors. */
+.kiosk-screen,
+.cart-screen,
+.kiosktip,
+.pay-screen,
+.rewards-screen,
+.finished-screen {
+  --kiosk-dark: #463f3a;    /* main text, primary buttons, borders */
+  --kiosk-muted: #8a817c;   /* secondary text, selected/pressed states */
+  --kiosk-soft: #bcb8b1;    /* category and secondary buttons */
+  --kiosk-light: #f4f3ee;   /* page background, text on dark */
+  --kiosk-accent: #e0afa0;  /* call-to-action buttons; use dark text on it */
+
+  /* Limelight for headings and category buttons, Chewy for everything else.
+     Both only ship in regular weight, so kiosk text is set to font-weight 400. */
+  --kiosk-heading-font: 'Limelight', 'Inter', sans-serif;
+  --kiosk-font: 'Chewy', 'Inter', sans-serif;
+
+  font-family: var(--kiosk-font);
+}

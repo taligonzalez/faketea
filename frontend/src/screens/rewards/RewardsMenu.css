@@ -1,0 +1,301 @@
+/* Main Screen Container */
+.rewards-screen {
+  --u: min(100vw / 1440, 100vh / 1024);
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f3f1ed;
+  color: #3d352e;
+  font-family: var(--kiosk-font);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.5vh 3vw 5vh;
+  box-sizing: border-box;
+}
+
+/* Header: Language Picker on Left, Title Centered */
+.reward-header {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  margin-bottom: 2vh;
+}
+
+.reward-lang {
+  justify-self: start;
+  width: clamp(10rem, 16vw, 18rem);
+}
+
+/* Optional styling for the dropdown wrapper/select inside .reward-lang */
+.reward-lang select,
+.reward-lang button {
+  width: 100%;
+  background-color: #433b36;
+  color: #ffffff;
+  border: none;
+  border-radius: 999em;
+  padding: 0.6em 1.2em;
+  font-size: clamp(0.85rem, 1.1vw, 1.1rem);
+  cursor: pointer;
+}
+
+.reward-lang .dd__trigger:focus-visible {
+  /* outline: 3px solid var(--kiosk-muted); */
+  /* outline-offset: 2px; */
+  outline: 3px solid #1a5fd0;
+  outline-offset: 2px;
+}
+
+.rewards-screen .dd {
+  font-family: var(--kiosk-font);
+}
+
+.rewards-screen .reward-title {
+    margin: 0;
+    white-space: nowrap;
+    font-weight: 400;
+    font-size: calc(72 * var(--u) * var(--kiosk-fs, 1));
+    line-height: 1.2;
+    letter-spacing: calc(-2.16 * var(--u));
+    color: var(--kiosk-dark);
+    font-family: 'Limelight', 'Inter', sans-serif;
+    grid-column: 2;
+    justify-self: center;
+}
+
+/* Subheader: Chat Circle on Left, Profile Details in the Center */
+.reward-subheader {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1.5vw;
+  margin-bottom: 3vh;
+}
+
+/* User Profile & Points Pill Badge */
+.reward-profile {
+  grid-column: 2;
+  justify-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.2em;
+  background-color: #ffffff;
+  border: 0.14em solid #6b635b;
+  border-radius: 999em;
+  padding: 0.6em 1.8em;
+  color: #3d352e;
+  font-size: clamp(0.9rem, 1.15vw, 1.15rem);
+  box-shadow: 0 0.3vh 0.8vh rgba(61, 53, 46, 0.06);
+}
+
+.reward-profile-label {
+  color: #595048;
+  font-weight: 400;
+}
+
+.reward-profile strong {
+  color: #3d352e;
+  font-weight: 700;
+}
+
+.reward-profile-divider {
+  color: #c4c1bc;
+  font-weight: 300;
+  user-select: none;
+}
+
+.reward-chatwrap {
+  position: relative;
+  grid-column: 1;
+  justify-self: start;
+  width: clamp(2.8rem, 4.2vw, 4.2rem);
+  height: clamp(2.8rem, 4.2vw, 4.2rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.reward-chatwrap:has(:focus-visible) {
+  outline: 3px solid #1a5fd0;
+  outline-offset: 2px;
+}
+
+.reward-circle {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.reward-chat {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 0.12em solid #433b36;
+  /* background-color: transparent; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 22%;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+  
+    /* transform: translate(-50%, -50%); */
+    
+    /* border: 0;
+    background: none;
+    cursor: pointer; */
+}
+
+.reward-chat:hover {
+  background-color: rgba(67, 59, 54, 0.08);
+  transform: scale(1.04);
+}
+
+.reward-chat img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.reward-clear-row {
+  margin-bottom: 2.2vh;
+}
+
+.reward-clear-button {
+  grid-area: auto;
+  justify-self: auto;
+  align-self: auto;
+}
+
+.reward-clear-button:focus-visible{
+  outline: 3px solid #1a5fd0;
+  outline-offset: 2px;
+}
+
+/* Rewards List Container */
+.rewards-menu {
+  width: 72%;
+  max-width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 2.2vh;
+  padding-bottom: 2.2vh;
+}
+
+/* Individual Pill-Shaped Reward Card */
+.reward-item {
+  width: 100%;
+  background-color: #ffffff;
+  border: 0.14em solid #6b635b;
+  border-radius: 2.6em;
+  padding: 2.2vh 3.2vw;
+  box-sizing: border-box;
+
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto;
+  grid-template-areas:
+    "name price"
+    "desc button";
+  column-gap: 3vw;
+  row-gap: 1.2vh;
+  align-items: center;
+  box-shadow: 0 0.3vh 0.8vh rgba(61, 53, 46, 0.06);
+}
+
+/* Top Left: Reward Name */
+.reward-item-name {
+  grid-area: name;
+  font-size: clamp(1.15rem, 1.65vw, 1.65rem);
+  font-weight: 600;
+  color: #3d352e;
+}
+
+/* Top Right: Point Cost */
+.reward-item-price {
+  grid-area: price;
+  justify-self: end;
+  font-size: clamp(1.1rem, 1.55vw, 1.55rem);
+  font-weight: 600;
+  color: #3d352e;
+  white-space: nowrap;
+}
+
+/* Bottom Left: Description */
+.reward-item-description {
+  grid-area: desc;
+  font-size: clamp(0.85rem, 1.05vw, 1.05rem);
+  color: #595048;
+  line-height: 1.45;
+  align-self: start;
+}
+
+/* Bottom Right: Apply Reward Button (Available / Green) */
+.reward-item-button {
+  grid-area: button;
+  justify-self: end;
+  align-self: center;
+  min-width: clamp(7.5rem, 11vw, 11rem);
+  padding: 0.55em 1.5em;
+  border-radius: 999em;
+  border: 0.12em solid #4d7a47;
+  background-color: #79b870;
+  color: #1e2b1d;
+  font-size: clamp(0.9rem, 1.15vw, 1.15rem);
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  text-align: center;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.reward-item-button:hover:not(:disabled) {
+  background-color: #68a65f;
+}
+
+.reward-item-button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.reward-item-button:focus-visible{
+  outline: 3px solid #1a5fd0;
+  outline-offset: 2px;
+}
+
+/* Unavailable State (Gray, matching style guide's muted gray buttons) */
+.reward-item-button.not-enough-points,
+.reward-item-button:disabled {
+  background-color: #c4c1bc;
+  border-color: #9e9a94;
+  color: #5c5752;
+  cursor: not-allowed;
+}
+
+/* Responsive adjustment for narrower/portrait kiosk screens */
+@media (max-aspect-ratio: 1/1) {
+  .rewards-menu {
+    width: 90%;
+  }
+
+  .reward-item {
+    border-radius: 2em;
+    padding: 2vh 4vw;
+  }
+}
+
+/*Styling for hiding additional screen reader elements*/
+.rewards-sr-only{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

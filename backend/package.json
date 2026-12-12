@@ -1,0 +1,23 @@
+{
+  "name": "backend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "renderpage": "node --watch index.js"
+  },
+  "dependencies": {
+    "@google-cloud/translate": "^10.3.0",
+    "cors": "^2.8.6",
+    "decimal.js": "^10.6.0",
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "google-auth-library": "^11.3.4",
+    "luxon": "^3.7.2",
+    "pg": "^8.23.1"
+  }
+}

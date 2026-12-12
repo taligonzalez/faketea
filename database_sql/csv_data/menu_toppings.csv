@@ -1,0 +1,11 @@
+id_topping,name,price,image_url
+1,Pearls (Boba),0.75,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692084852-0ZUHIE89WLZPQBWASPKS/Topping_Pearls+%28Boba%29.png?format=1000w
+2,Coffee Jelly,0.75,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692084930-4Q9DXBCHYZ2ECGCBSZQZ/Topping_CoffeeJelly.png?format=2500w
+3,Pudding,0.75,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692084891-IN4K8QK4VKS25E2A0MOB/Topping_Pudding.png?format=2500w
+4,Lychee Jelly,0.75,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692084881-XKD6AAU8EGEI0O5YQOJT/Topping_LycheeJelly+%281%29.png?format=2500w
+5,Honey Jelly,0.75,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692084874-UVMD16RAWVH9ZVI16JOU/Topping_HoneyJelly.png?format=2500w
+6,Crystal Boba,1.0,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692084862-Q3VO78PGG3UDQ255IY9X/Topping_CrystalBoba.png?format=2500w
+7,Mango Popping Boba,1.0,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692084911-0IVYYD387YPPM3KWEOSH/Topping_MangoPoppingBoba.png?format=2500w
+8,Strawberry Popping Boba,1.0,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692084901-M40F47PMQUKY1SPRXO8X/Topping_StrawberryPoppingBoba.png?format=2500w
+9,Ice Cream,1.0,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692084940-0K77XEJPEFYEFWXXVLB1/Topping_IceCream.png?format=2500w
+10,Crema,1.0,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692084920-DJGG11AZH1MWT5MEIO4V/Topping_Creama.png?format=2500w

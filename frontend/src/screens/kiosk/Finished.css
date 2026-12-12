@@ -1,0 +1,111 @@
+/* Fills the window; --u is one design pixel (1440x1024 design) scaled to the window. */
+.finished-screen {
+    --u: min(100vw / 1440, 100vh / 1024);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    padding-top: 3.4vh;
+    background: var(--kiosk-light);
+    overflow: hidden;
+}
+
+.finished-title {
+    margin: 0;
+    text-align: center;
+    font-family: var(--kiosk-heading-font);
+    font-weight: 400;
+    font-size: calc(64 * var(--u) * var(--kiosk-fs, 1));
+    line-height: 1.2;
+    letter-spacing: calc(-1.28 * var(--u));
+    color: var(--kiosk-dark);
+    white-space: nowrap;
+}
+
+.finished-message {
+    width: 72.2vw;
+    height: 23.8vh;
+    margin-top: 7.4vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+
+.finished-message p {
+    margin: 0;
+    font-family: var(--kiosk-font);
+    font-weight: 400;
+    font-size: calc(64 * var(--u) * var(--kiosk-fs, 1));
+    line-height: 1;
+    color: var(--kiosk-dark);
+    white-space: nowrap;
+}
+
+.finished-fields {
+    display: grid;
+    grid-template-columns: 32.6vw 30.8vw;
+    align-items: center;
+    row-gap: 2.8vh;
+    margin-top: 2.5vh;
+}
+
+.finished-label {
+    margin: 0;
+    font-family: var(--kiosk-font);
+    font-weight: 400;
+    font-size: calc(56 * var(--u) * var(--kiosk-fs, 1));
+    line-height: 1;
+    color: var(--kiosk-dark);
+    white-space: nowrap;
+}
+
+.finished-field {
+    height: 9.8vh;
+    display: flex;
+    align-items: center;
+    padding: 0 calc(24 * var(--u));
+    border: 2px solid var(--kiosk-soft);
+    border-radius: calc(8 * var(--u));
+}
+
+.finished-field p {
+    margin: 0;
+    font-family: var(--kiosk-font);
+    font-size: calc(45 * var(--u) * var(--kiosk-fs, 1));
+    line-height: 1;
+    color: var(--kiosk-dark);
+}
+
+.finished-ok {
+    width: 24.1vw;
+    height: 10.4vh;
+    margin-top: 11.8vh;
+    padding: calc(12 * var(--u));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--kiosk-dark);
+    border: 1px solid var(--kiosk-dark);
+    border-radius: calc(8 * var(--u));
+    cursor: pointer;
+    text-decoration: none;
+    font-family: var(--kiosk-font);
+    font-size: calc(45 * var(--u) * var(--kiosk-fs, 1));
+    line-height: 1;
+    color: var(--kiosk-light);
+    white-space: nowrap;
+}
+
+.finished-ok {
+    background: var(--kiosk-accent);
+    border-color: var(--kiosk-accent);
+    color: var(--kiosk-dark);
+}
+.finished-ok:focus-visible {
+    outline: 3px solid #1a5fd0;
+    outline-offset: 2px;
+}

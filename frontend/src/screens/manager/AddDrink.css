@@ -1,0 +1,165 @@
+.adddrink-btn{
+    position: absolute;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background: #d4c9c9;
+    border: 1px solid #2c2c2c;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 32px;
+    line-height: 1;
+    color: #2c2c2c;
+    cursor: pointer;
+}.adddrink-title{
+    position: absolute;
+    margin: 0;
+    white-space: nowrap;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 1.2;
+    letter-spacing: -0.96px;
+    color: #1e1e1e;
+}.adddrink-field{
+    position: absolute;
+    width: 350px;
+    height: 106.333px;
+    border-radius: 7.595px 7.595px 0 0;
+    font-family: 'Roboto', 'Inter', sans-serif;
+}.adddrink-input-wrap{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 106.333px;
+    background: #f6e4ff;
+}.adddrink-label{
+    position: absolute;
+    margin: 0;
+    left: 5px;
+    top: 13px;
+    width: 269.63px;
+    font-size: 22.786px;
+    line-height: 30.381px;
+    letter-spacing: 0.7595px;
+    color: #49454f;
+}.adddrink-input{
+    position: absolute;
+    left: 17px;
+    top: 44px;
+    width: calc(100% - 34px);
+    height: 46px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font-family: inherit;
+    font-size: 30.381px;
+    line-height: 45.571px;
+    letter-spacing: 0.9494px;
+    color: #1d1b20;
+}.adddrink-indicator{
+    position: absolute;
+    left: 0;
+    top: 104.4px;
+    width: 100%;
+    height: 1.9px;
+    background: #49454f;
+}.adddrink-support{
+    position: absolute;
+    margin: 0;
+    left: 30.381px;
+    top: 113.6px;
+    width: 338.24px;
+    font-size: 22.786px;
+    line-height: 30.381px;
+    letter-spacing: 0.7595px;
+    color: #49454f;
+}.adddrink-type{
+    position: absolute;
+    width: 398.75px;
+}.adddrink-type .dd{
+    width: 100%;
+}.adddrink-type .dd__menu{
+    min-width: 100%;
+    width: 100%;
+}.adddrink-grid{
+    position: absolute;
+    overflow-x: hidden;
+    overflow-y: auto;
+}.adddrink-ingr{
+    position: absolute;
+    width: 193.869px;
+    height: 99.358px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14.54px;
+    background: #2c2c2c;
+    border: 1.212px solid #2c2c2c;
+    border-radius: 9.693px;
+    font-family: 'Inter', sans-serif;
+    font-size: 27.9px;
+    line-height: 1;
+    color: #f5f5f5;
+    white-space: normal;
+    text-align: center;
+    overflow-wrap: break-word;
+    cursor: pointer;
+}.adddrink-check{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 16.948px;
+    height: 53px;
+    cursor: pointer;
+}.adddrink-box{
+    appearance: none;
+    -webkit-appearance: none;
+    flex: none;
+    width: 22.598px;
+    height: 22.598px;
+    margin: 0;
+    background: #fff;
+    border: 1.412px solid #757575;
+    border-radius: 5.649px;
+    cursor: pointer;
+}.adddrink-box:checked{
+    background: #2c2c2c;
+    border-color: #2c2c2c;
+}.adddrink-checklabel{
+    font-family: 'Inter', sans-serif;
+    font-size: 38.134px;
+    line-height: 1.4;
+    color: #1e1e1e;
+    white-space: nowrap;
+}.adddrink-btn{
+    position: absolute;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background: #d4c9c9;
+    border: 1px solid #2c2c2c;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 32px;
+    line-height: 1;
+    color: #2c2c2c;
+    white-space: nowrap;
+
+} .adddrink-close img{
+    display: block;
+    position: absolute;
+    inset: 0;
+    left: 1340px;
+    /* calc(1440px - width); */
+    /* width: 100%;
+    height: 100%; */
+    cursor: pointer;
+}

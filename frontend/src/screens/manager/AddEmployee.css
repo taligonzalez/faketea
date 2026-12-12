@@ -1,0 +1,99 @@
+.addemployee-title{
+    position: absolute;
+    margin: 0;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 1.2;
+    letter-spacing: -1.28px;
+    color: #1e1e1e;
+}.addemployee-field{
+    position: absolute;
+    background: #f6e4ff;
+    border-radius: 7.595px 7.595px 0 0;
+    font-family: 'Roboto', sans-serif;
+}.addemployee-label{
+    position: absolute;
+    left: 18px;
+    top: 22px;
+    width: 436px;
+    font-size: 22.786px;
+    line-height: 30.381px;
+    letter-spacing: 0.7595px;
+    color: #49454f;
+    white-space: nowrap;
+}.addemployee-input{
+    position: absolute;
+    left: 18px;
+    top: 52px;
+    width: 405px;
+    height: 46px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    font-size: 30.381px;
+    line-height: 45.571px;
+    letter-spacing: 0.9494px;
+    color: #1d1b20;
+}.addemployee-line{
+    position: absolute;
+    left: 0;
+    top: 105px;
+    width: 100%;
+    height: 1px;
+    display: block;
+}.addemployee-support{
+    position: absolute;
+    left: 0;
+    top: 106px;
+    width: 100%;
+    margin: 0;
+    padding: 7.595px 30.381px 0;
+    font-size: 22.786px;
+    line-height: 30.381px;
+    letter-spacing: 0.7595px;
+    color: #49454f;
+}.addemployee-submit{
+    position: absolute;
+    padding: 12px;
+    background: #d4c9c9;
+    border: 1px solid #2c2c2c;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 1;
+    color: #2c2c2c;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.addemployee-error{
+    position: absolute;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 26px;
+    line-height: 1.3;
+    color: #b3261e;
+}
+.addemployee-close{
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    width: 90px;
+    height: 92px;
+    display: block;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+.addemployee-close img{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+}

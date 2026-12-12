@@ -1,0 +1,119 @@
+/* Shared DrinkCard: white card with thumbnail, name + modifiers, price, and a remove button.
+   Screens can recolor it by setting --dc-text, --dc-muted and --dc-shadow on .drink-card. */
+.drink-card {
+  --u: min(100vw / 1440, 100vh / 1024);
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: calc(20 * var(--u));
+  padding: calc(16 * var(--u));
+  background: #fff;
+  border-radius: calc(16 * var(--u));
+  box-shadow: 0 calc(2 * var(--u)) calc(10 * var(--u)) var(--dc-shadow, rgba(0, 0, 0, 0.08));
+}
+.drink-card-img {
+  flex: none;
+  width: calc(96 * var(--u));
+  height: calc(96 * var(--u));
+  display: block;
+  object-fit: cover;
+  border-radius: calc(12 * var(--u));
+  background: #eee;
+}
+/* Name and modifiers sit right next to the image, left-aligned, with a tight gap */
+.drink-card-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: calc(5 * var(--u));
+}
+.drink-card-name {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: calc(28 * var(--u));
+  line-height: 1.2;
+  color: var(--dc-text, #000);
+}
+.drink-card-desc {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: calc(18 * var(--u));
+  line-height: 1.35;
+  color: var(--dc-muted, #666);
+}
+.drink-card-price {
+  flex: none;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: calc(28 * var(--u));
+  line-height: 1.2;
+  color: var(--dc-text, #000);
+}
+/* Quiet round remove button that turns red on hover/press */
+.drink-card-x {
+  flex: none;
+  width: calc(48 * var(--u));
+  height: calc(48 * var(--u));
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--dc-muted, #888);
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+.drink-card-x svg {
+  width: calc(24 * var(--u));
+  height: calc(24 * var(--u));
+  display: block;
+}
+.drink-card-x:hover,
+.drink-card-x:active {
+  background: #fbe4e1;
+  color: #c0392b;
+}
+.drink-card-x:focus-visible {
+  outline: 3px solid #1a5fd0;
+  outline-offset: 2px;
+}
+
+.drink-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.drink-card-edit {
+  width: 48px;
+  height: 48px;
+  padding: 10px;
+  display: grid;
+  place-items: center;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.drink-card-edit svg {
+  width: 100%;
+  height: 100%;
+}
+
+.drink-card-edit:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.drink-card-edit:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}

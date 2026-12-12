@@ -1,0 +1,549 @@
+.cd-h2{
+    position: absolute;
+    margin: 0;
+    width: 350px; 
+    height: 65px;
+    display: flex;
+    align-items: flex-end;
+    white-space: normal;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+    font-family: var(--kiosk-heading-font);
+    font-weight: 400;
+    font-size: 27px;
+    line-height: 1.2;
+    letter-spacing: -0.54px;
+    color: var(--kiosk-dark);
+    padding-bottom: 20px;
+}.cd-drink{
+    position: absolute;
+    left: 10px;
+    top: 100px;
+    width: 371px;
+    height: 515px;
+    display: block;
+    object-fit: contain;
+}.cd-info{
+    position: absolute;
+    left: 10px;
+    top: 620px;
+    bottom: 0;
+    width: 371px;
+    overflow-y: auto;
+}.cd-name{
+    margin: 0 0 6px;
+    text-align: center;
+    font-family: var(--kiosk-heading-font);
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: -0.6px;
+    color: var(--kiosk-dark);
+}.cd-desc{
+    text-align: center;
+    font-family: var(--kiosk-font);
+    font-size: 20px;
+    line-height: 1.4;
+    color: var(--kiosk-dark);
+}.cd-desc p{
+    margin: 0;
+} .cd-size-options{
+    position: absolute;
+    left: 412px;
+    top: 62px;
+    width: 337px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+.cd-scroll{
+    position: absolute;
+    left: 412px;
+    top: 111px;
+    width: 337px;
+    height: 712px;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+.cd-scroll-sized{
+    top: 210px;
+    height: 589px;
+}
+.cd-scroll > div{
+    position: static;
+}
+.cd-topping{
+    position: absolute;
+    width: 113px;
+    height: 118px;
+    display: block;
+
+} .cd-topping img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cd-topping-name{
+    position: absolute;
+    width: 113px;
+    text-align: center;
+    font-family: var(--kiosk-font);
+    font-size: 20px;
+    line-height: 1.4;
+    color: var(--kiosk-dark);
+}
+.cd-topping-price{
+    display: block;
+    font-size: 18px;
+    opacity: 0.8;
+}.cd-check{
+    position: absolute;
+    left: 901px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 120px;
+    cursor: pointer;
+}.cd-check input{
+    appearance: none;
+    -webkit-appearance: none;
+    margin: 0;
+    flex: none;
+    width: 16px;
+    height: 16px;
+    background: #fff;
+    border: 1px solid var(--kiosk-soft);
+    border-radius: 4px;
+}.cd-check input:focus-visible{
+    outline: 3px solid #1a5fd0;
+    outline-offset: 2px;
+}.cd-check input:checked{
+    background: var(--kiosk-dark);
+    border-color: var(--kiosk-dark);
+}.cd-check span{
+    font-family: var(--kiosk-font);
+    font-weight: 400;
+    font-size: 27px;
+    line-height: 1.4;
+    color: var(--kiosk-dark);
+}.cd-temp{
+    position: absolute;
+    width: 113px;
+    height: 65px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--kiosk-dark);
+    border: 1px solid var(--kiosk-dark);
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    font-family: var(--kiosk-font);
+    font-size: 16px;
+    line-height: 1;
+    color: var(--kiosk-light);
+    white-space: nowrap;
+}.cd-close{
+    position: absolute;
+    z-index: 2;
+    left: 10px;
+    top: 5px;
+    width: 90px;
+    height: 92px;
+    display: block;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}.cd-close:focus-visible{
+    outline: 3px solid #1a5fd0;
+    outline-offset: 2px;
+}.cd-close img{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+}.cd-add-controls{
+    position: absolute;
+    left: 859px;
+    top: 676px;
+    width: 284px;
+    height: 104px;
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+}
+.cd-quantity{
+    flex: 0 0 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px;
+    border: 1px solid var(--kiosk-dark);
+    border-radius: 8px;
+    color: var(--kiosk-dark);
+    font-family: var(--kiosk-font);
+    font-size: 24px;
+}
+.cd-quantity button{
+    width: 32px;
+    height: 48px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+}
+.cd-quantity button:focus-visible{
+    outline: 3px solid #1a5fd0;
+    outline-offset: 1px;
+}
+.cd-quantity button:disabled{
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+.cd-quantity span{
+    min-width: 20px;
+    text-align: center;
+}
+.cd-add-controls .cd-add{
+    position: static;
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    height: 100%;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--kiosk-accent);
+    border: 1px solid var(--kiosk-dark);
+    border-radius: 8px;
+    overflow: hidden;
+    font-family: var(--kiosk-font);
+    font-size: 24px;
+    line-height: 1;
+    color: var(--kiosk-dark);
+    white-space: nowrap;
+}
+.cd-add:focus-visible{
+    outline: 3px solid #1a5fd0;
+    outline-offset: 2px;
+}.cd-price{
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.cd-toppings {
+    text-wrap: wrap;
+}
+
+.cd-add {
+    border-color: var(--kiosk-accent);
+}
+/* Scoped to the popup's own layout wrappers (not .kiosk-screen) so these beat the shared .btn styles wherever the popup is rendered, kiosk or cart */
+:is(.cd-layout, .cd-simple-layout) .cd-temp {
+    --bg: var(--kiosk-dark);
+    --fg: var(--kiosk-light);
+    --border: var(--kiosk-dark);
+    --bg-selected: var(--kiosk-muted);
+    font-family: var(--kiosk-font);
+}
+:is(.cd-layout, .cd-simple-layout) .cd-topping {
+    --bg-selected: transparent;
+    /* .btn uses `border: 0px`, which also sets border-style to none, so the hover/selected borders never render without this */
+    border-style: solid;
+    border-color: transparent;
+    transition: border-color 0.15s;
+}
+:is(.cd-layout, .cd-simple-layout) .cd-topping:hover:not(:disabled) {
+    border-color: var(--kiosk-muted);
+    border-width: 8px;
+}
+/* The :hover selector matches the hover rule's specificity so a selected topping stays navy while hovered */
+:is(.cd-layout, .cd-simple-layout) .cd-topping.is-selected,
+:is(.cd-layout, .cd-simple-layout) .cd-topping.is-selected:hover {
+    border-color: var(--kiosk-dark);
+    border-width: 8px;
+}
+/* Simple view: the right side of the popup shows one section at a time (toppings, sugar, then ice).
+   Unlike the fixed-position layout above, this area uses normal flow so larger text wraps instead of overlapping. */
+.cd-step{
+    position: absolute;
+    left: 412px;
+    top: 40px;
+    right: 40px;
+    bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.cd-step-count{
+    margin: 0;
+    font-family: var(--kiosk-font);
+    font-size: 22px;
+    color: var(--kiosk-muted);
+}
+.cd-step-title{
+    margin: 0;
+    font-family: var(--kiosk-heading-font);
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 1.2;
+    color: var(--kiosk-dark);
+}
+.cd-step-title:focus{
+    outline: none; /* focused by code for screen readers, not by the customer */
+}
+.cd-step-body{
+    flex: 1;
+    min-height: 0; /* lets the body scroll instead of pushing the nav buttons off the popup */
+    overflow-y: auto;
+    padding: 4px; /* room for the focus outline */
+}
+.cd-step-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+.cd-step-list{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+:is(.cd-layout, .cd-simple-layout) .cd-option{
+    --bg: var(--kiosk-soft);
+    --fg: var(--kiosk-dark);
+    --border: var(--kiosk-dark);
+    --bg-selected: var(--kiosk-dark);
+    min-height: 80px;
+    padding: 12px;
+    border: 2px solid var(--kiosk-dark);
+    border-radius: 8px;
+    font-family: var(--kiosk-font);
+    font-size: 28px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+:is(.cd-layout, .cd-simple-layout) .cd-option.is-selected{
+    color: var(--kiosk-light);
+}
+.cd-option .cd-topping-price{
+    font-size: 22px;
+}
+.cd-size-price{
+    display: block;
+    font-size: 0.75em;
+    white-space: nowrap;
+}
+/* Keep each topping price on one line: on its own line under the name, and never broken mid-price
+   (the buttons' overflow-wrap: anywhere would otherwise split it, e.g. "+$0." / "75") */
+.cd-topping-price{
+    display: block;
+    white-space: nowrap;
+    overflow-wrap: normal;
+}
+.cd-step-nav{
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+:is(.cd-layout, .cd-simple-layout) .cd-step-nav > *{
+    width: 260px;
+    height: 90px;
+}
+.cd-step .cd-add{
+    position: static; /* cd-add is absolutely positioned in the normal layout */
+}
+.cd-step-nav .cd-add-controls{
+    position: static;
+    width: 260px;
+    height: 90px;
+    flex: none;
+}
+.cd-step-nav .cd-quantity{
+    flex-basis: 88px;
+}
+:is(.cd-layout, .cd-simple-layout) .cd-option.cd-size-option{
+    min-height: 48px;
+    padding: 8px;
+    font-size: 20px;
+}
+
+/* Keep both customization modes in normal flow so wrapped text and option lists
+   cannot collide with neighboring controls. */
+.cd-layout,
+.cd-simple-layout{
+    position: absolute;
+    inset: 0;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: minmax(250px, 371px) minmax(0, 1fr);
+    gap: 31px;
+    padding: 100px 40px 30px 10px;
+}
+.cd-layout{
+    height: 100%;
+}
+.cd-preview{
+    min-width: 0;
+    min-height: 0;
+    display: grid;
+    grid-template-rows: minmax(0, 3fr) minmax(0, 1fr);
+    gap: 5px;
+}
+.cd-preview .cd-drink{
+    position: static;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+}
+.cd-preview .cd-info{
+    position: static;
+    width: auto;
+    min-height: 0;
+    overflow-y: auto;
+}
+.cd-customize{
+    min-width: 0;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 337px) minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    gap: 14px 20px;
+}
+.cd-size-section{
+    grid-column: 1 / -1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.cd-customize .cd-h2{
+    position: static;
+    width: auto;
+    height: auto;
+    min-height: 42px;
+    padding: 0;
+    align-items: flex-end;
+    font-size: 25px;
+}
+.cd-customize .cd-size-options{
+    position: static;
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+.cd-topping-section,
+.cd-options-section{
+    min-width: 0;
+    min-height: 0;
+}
+.cd-topping-section{
+    grid-column: 1;
+    grid-row: 2;
+    display: flex;
+    flex-direction: column;
+}
+.cd-topping-section .cd-h2{
+    flex: none;
+}
+.cd-topping-section .cd-scroll{
+    position: static;
+    width: auto;
+    height: auto;
+    min-height: 0;
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: start;
+    gap: 14px 10px;
+    padding: 4px;
+}
+.cd-scroll-sized{
+    top: auto;
+}
+.cd-topping-section .cd-topping-card{
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+.cd-topping-section .cd-topping{
+    position: static;
+    width: 100%;
+    height: 118px;
+    flex: none;
+}
+.cd-topping-section .cd-topping-name{
+    position: static;
+    width: 100%;
+    overflow-wrap: anywhere;
+}
+.cd-options-section{
+    grid-column: 2;
+    grid-row: 2;
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 8px;
+    overflow-y: auto;
+    padding: 4px;
+}
+.cd-options-section .cd-h2{
+    min-height: 42px;
+}
+.cd-sugar-options{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+    gap: 8px 12px;
+}
+.cd-options-section .cd-check{
+    position: static;
+    min-width: 0;
+    gap: 8px;
+}
+.cd-options-section .cd-check span{
+    font-size: 24px;
+    overflow-wrap: anywhere;
+}
+.cd-temperature-title{
+    margin-top: 8px;
+}
+.cd-temperature-options{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+.cd-options-section .cd-temp{
+    position: static;
+    width: 100%;
+    min-width: 0;
+    min-height: 60px;
+    height: auto;
+    padding: 8px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+.cd-customize-actions{
+    grid-column: 2;
+    grid-row: 3;
+    display: flex;
+    justify-content: flex-end;
+}
+.cd-customize-actions .cd-add-controls{
+    position: static;
+    width: min(100%, 284px);
+    height: 92px;
+}
+.cd-simple-layout .cd-step{
+    position: static;
+    min-width: 0;
+    min-height: 0;
+}

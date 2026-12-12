@@ -1,0 +1,88 @@
+/* Shared foundation for the static Figma screens. */
+:root{
+    /* Figma variables (Simple Design System) */
+  --sds-typography-title-page-font-family: 'Inter', sans-serif;
+    --sds-typography-title-page-font-weight: 700;
+    --sds-typography-title-page-size-base: 48px;
+    --sds-typography-heading-font-family: 'Inter', sans-serif;
+    --sds-typography-heading-font-weight: 600;
+    --sds-typography-body-font-family: 'Inter', sans-serif;
+    --sds-typography-body-font-weight-regular: 400;
+    --sds-size-radius-200: 8px;
+    --sds-size-stroke-border: 1px;
+    --sds-size-space-200: 8px;
+    --sds-size-space-300: 12px;
+    --ink: #1e1e1e;
+    --btn-bg: #c6c6c6;
+    --btn-border: #2c2c2c;
+}*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}html,
+body,
+#root{
+    margin: 0;
+    min-height: 100%;
+}body{
+    background: #e9e9e9;
+    /* canvas colour behind the frame */
+  font-family: 'Inter', sans-serif;
+    color: var(--ink);
+}h1, h2, h3, p, ul{
+    margin: 0;
+    padding: 0;
+}ul{
+    list-style: none;
+}a{
+    color: inherit;
+    text-decoration: none;
+}button{
+    font: inherit;
+    color: inherit;
+}/* A screen is a fixed-size Figma frame, centred on the canvas. */
+.fig-stage{
+    min-height: 100vh;
+    overflow: auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 24px;
+}.fig-frame{
+    position: relative;
+    flex: none;
+    background: #fff;
+    overflow: hidden;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.18);
+}/* Absolute-position helper (use inline left/top/width/height from Figma) */
+.fig-abs{
+    position: absolute;
+}/* Shared text styles from the Figma variables */
+.t-title{
+    font-family: var(--sds-typography-title-page-font-family);
+    font-weight: var(--sds-typography-title-page-font-weight);
+    font-size: var(--sds-typography-title-page-size-base);
+    line-height: 1.2;
+    letter-spacing: -0.96px;
+    color: var(--ink);
+}.t-heading{
+    font-family: var(--sds-typography-heading-font-family);
+    font-weight: var(--sds-typography-heading-font-weight);
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: -0.64px;
+    color: var(--ink);
+}.t-body{
+    font-family: var(--sds-typography-body-font-family);
+    font-weight: var(--sds-typography-body-font-weight-regular);
+    font-size: 24px;
+    line-height: 1.4;
+    color: var(--ink);
+}/* Scroll containers: keep the Figma frame size, scroll the overflow */
+.fig-scroll-y{
+    overflow-x: hidden;
+    overflow-y: auto;
+}.fig-scroll-x{
+    overflow-x: auto;
+    overflow-y: hidden;
+}

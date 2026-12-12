@@ -1,0 +1,175 @@
+/* Two columns: inventory sidebar on the left, orders fill the rest. */
+.kitchen{
+    box-sizing: border-box;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: clamp(200px, 24vw, 420px) 1fr;
+    background: #fff;
+    font-family: 'Inter', sans-serif;
+    color: #000;
+}
+
+/* Sidebar: Out of Stock on top, Running Low below, each takes half the height. */
+.kitchen-sidebar{
+    min-height: 0;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: clamp(12px, 2.5vh, 32px);
+    padding: clamp(12px, 2.5vh, 26px) clamp(12px, 1.5vw, 24px);
+    background: #d9d9d9;
+    box-sizing: border-box;
+}.kitchen-stock{
+    width: 100%;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}.kitchen-stock-title{
+    margin: 0;
+    font-weight: bold;
+    font-size: clamp(20px, 2.6vw, 44px);
+}.kitchen-box{
+    flex: 1;
+    min-height: 0;
+    border: 2px solid #000;
+    overflow-y: auto;
+    overflow-x: hidden;
+    font-size: clamp(16px, 1.8vw, 32px);
+    padding: 10px;
+    border-radius: 20px;
+    background: #fff;
+}
+
+/* Orders: as many card columns as fit; scrolls vertically when there are too many. */
+.kitchen-orders{
+    min-height: 0;
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(clamp(220px, 18vw, 340px), 1fr));
+    /* Rows always grow to their tallest card. `auto` rows can shrink to the card's
+       min-height when the container overflows (cards have overflow:hidden), which
+       makes tall tickets spill into the next row and overlap. */
+    grid-auto-rows: max-content;
+    align-items: start;
+    align-content: start;
+    gap: clamp(10px, 1.2vw, 20px);
+    padding: clamp(10px, 1.2vw, 20px);
+    box-sizing: border-box;
+    font-size: clamp(14px, 1.15vw, 22px);
+}
+
+
+/*ORDER CARD CSS*/
+.kitchen-card{
+    display: flex;
+    flex-direction: column;
+
+    border-radius: 12px;
+    /* No inner scrolling: the card grows taller as drinks are added */
+    overflow: hidden;
+    border: 1px solid black;
+    width: 100%;
+    height: auto;
+    min-height: clamp(220px, 30vh, 360px);
+    min-width: 0;
+    padding: 1em;
+    box-sizing: border-box;
+}.kitchen-card-bg{
+    position: absolute;
+    inset: 0;
+    background: #fff;
+}.kitchen-card-border{
+    position: absolute;
+    inset: 0;
+    border: 1px solid #000;
+    pointer-events: none;
+}.kitchen-card-status{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    /* Stretch edge-to-edge across the card, cancelling the card's padding */
+    margin: -1em -1em 0;
+    min-height: 2.6em;
+    font-size: 1.15em;
+    font-weight: 600;
+    background: #51a156;
+}.status-ticket-num{
+    padding: 5px;
+    font-weight: bold;
+}.kitchen-card-status--red{
+    background: #b34242;
+}
+.status-time{
+    padding: 5px;
+    font-weight: bold;
+}
+.kitchen-card-text{
+    position: absolute;
+    margin: 0;
+    white-space: nowrap;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 15.959px;
+    line-height: normal;
+    color: #000;
+}.kitchen-card-white{
+    color: #fff;
+}.kitchen-card-right{
+    text-align: right;
+}.kitchen-card-drink-name{
+    font-size: 1.15em;
+    font-weight: bold;
+    margin-top: 0.6em;
+}.kitchen-card-bold{
+    font-weight: 600;
+}.kitchen-card-line{
+    position: absolute;
+    left: 8px;
+    top: 136px;
+    width: 233px;
+    height: 0;
+    border-top: 1px solid #000;
+}.kitchen-complete{
+    position: absolute;
+    width: 205px;
+    height: 47.613px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5.29px;
+    background: #c6c6c6;
+    border: 0.441px solid #2c2c2c;
+    border-radius: 3.527px;
+    font-family: 'Inter', sans-serif;
+    font-size: 20.28px;
+    line-height: 1;
+    color: #000;
+    white-space: nowrap;
+    cursor: pointer;
+}
+.kitchen-complete-butt{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.butt{
+    margin-top:auto;
+    display: flex;
+    justify-content: center;
+    border-radius: 12px;
+}
+.kitchen-card-cup-size,
+.kitchen-card-toppings{
+    padding-left: 10px;
+    padding-bottom: 5px;
+}
+.kitchen-card-sugar{
+    padding-left: 10px;
+    padding-bottom: 5px;
+}
+.kitchen-card-ice{
+    padding-left: 10px;
+    padding-bottom: 5px;
+}

@@ -1,0 +1,16 @@
+└── backend/
+    ├── package.json          # existing: pg, express, dotenv
+    ├── index.js             # entry point: creates app, mounts routes, listens
+    ├── db.js                 # pg Pool, loads ../.env
+    ├── routes/               # one file per API area, thin: parse req → call query → send res
+    │   ├── menu.js           # /api/menu        drinks + toppings (kiosk, cashier, EditMenuItems, AddDrink, AddTopping)
+    │   ├── orders.js         # /api/orders      create/cancel/complete orders (cashier, kiosk, kitchen, OrderHistory)
+    │   ├── inventory.js      # /api/inventory   (EditInventory, AddInventoryItem)
+    │   ├── managerEmployeesRouter.js      # /api/employees   (Employees, AddEmployee)
+    │   └── reports.js        # /api/reports     sales report, X report
+    └── queries/              # all SQL lives here, one file per area
+        ├── menu.js
+        ├── orders.js
+        ├── inventory.js
+        ├── managerEmployeesRouter.js
+        └── reports.js

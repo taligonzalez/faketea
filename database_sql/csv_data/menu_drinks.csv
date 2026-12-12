@@ -1,0 +1,21 @@
+id_drink,name,price,hot_available,is_non_caffeinated,category,image_url
+1,Classic Pearl Milk Tea,5.8,True,False,Milky Series,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691938638-0LQYYZ0J04XJVK2OH9WR/MilkSeries_02.png?format=1000w
+2,Honey Pearl Milk Tea,6.0,True,False,Milky Series,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691938600-GF3N9V6HU6U6AWMFZ0N9/MilkSeries_01.png?format=1000w
+3,Coffee Crema,6.5,True,False,Milky Series,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691938618-7N65Y881KYPXVN32IBHE/MilkSeries_03.png?format=1000w
+4,Coffee Milk Tea w/ Coffee Jelly,6.25,True,False,Milky Series,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691938686-JMDTLGXOBBVALUROBSBF/MilkSeries_04.png?format=1000w
+5,Hokkaido Pearl Milk Tea,6.25,True,False,Milky Series,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691938675-NOF85TUQXHVJLP5UOFWR/MilkSeries_10.png?format=1000w
+6,Thai Pearl Milk Tea,6.25,True,False,Milky Series,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691938627-M44TLGTNWRBUEWJAAMVI/MilkSeries_06.png?format=1000w
+7,Taro Pearl Milk Tea,6.25,True,False,Milky Series,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691938649-GKJUDYPFIMMDLK17GEO1/MilkSeries_07.png?format=1000w
+8,Mango Green Milk Tea,6.5,True,False,Milky Series,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691938609-4TEME4JQ8M3PP2LA4AX8/MilkSeries_08.png?format=1000w
+9,Golden Retriever,6.75,True,False,Milky Series,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691938656-22QY4YZNG03WB2Z9B3E6/MilkSeries_09.png?format=1000w
+10,Coconut Pearl Milk Tea,6.75,True,False,Milky Series,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691938667-7LS4PYI2PCYP83JSLG4C/MilkSeries_05.png?format=1000w
+11,Classic Tea,4.65,True,False,Fresh Brew,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692082748-T1J1K0YKNSIYHVSZLSMB/FreshBrew_11_black.png?format=1000w
+12,Honey Tea,4.85,True,False,Milky Series,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760692082758-APU5YIEDJK86FKUQ1XQ5/FreshBrew_11_green.png?format=1000w
+13,Mango Green Tea,5.8,False,False,Fruity Beverage,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691919735-K4SXJBPZCJ4LZ3ZVCEKQ/Fruity_13.png?format=1000w
+14,Passion Chess,6.25,False,False,Fruity Beverage,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691919763-DF1AOR80K1KUD7W04GDM/Fruity_14.png?format=1000w
+15,Berry Lychee Burst,6.25,False,False,Fruity Beverage,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691919755-KXTRXBMX2F3O93LHZB6V/Fruity_15.png?format=1000w
+16,Peach Tea w/ Honey Jelly,6.25,False,False,Fruity Beverage,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691919715-FDQ6FHJTNVUM7TM5G3GD/Fruity_16.png?format=1000w
+17,Mango & Passion Fruit Tea,6.25,False,False,Fruity Beverage,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691919745-DWGX7MLTSQO3R7KC6IIT/Fruity_17.png?format=1000w
+18,Honey Lemonade,5.2,False,True,Fruity Beverage,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691919724-LNWQLQ0YGUHDX2UN2YOL/Fruity_18+%281%29.png?format=1000w
+19,Tiger Boba,6.5,False,True,Non-Caffeinated,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691917089-LGZ6OJLREK6LASOJFVTQ/NonC_19.png?format=1000w
+20,Strawberry Coconut,6.5,True,True,Non-Caffeinated,https://images.squarespace-cdn.com/content/v1/68f206cca9dce96f2599130d/1760691917105-AK6NIVLKOSS7YJ07ZR2D/NonC_20.png?format=1000w

@@ -1,0 +1,162 @@
+.rewards-profile-dialog {
+    position: relative;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    width: 100%;
+    height: 100%;
+    min-height: 480px;
+    padding: 56px 48px 40px;
+    background: #f3f1ed;
+    color: #3d352e;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    text-align: center;
+}
+
+.rewards-profile-dialog .rewards-profile-title {
+    margin: 0;
+    color: #3d352e;
+    font-family: var(--kiosk-heading-font, 'Segoe UI', system-ui, sans-serif);
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.rewards-profile-dialog .rewards-profile-fields {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+}
+
+.rewards-profile-dialog .rewards-profile-field {
+    box-sizing: border-box;
+    display: flex;
+    flex: 1 1 280px;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    max-width: 360px;
+    padding: 18px 20px;
+    border: 2px solid #6b635b;
+    border-radius: 20px;
+    background: #fff;
+    color: #3d352e;
+}
+
+.rewards-profile-dialog .rewards-profile-label {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.rewards-profile-dialog .rewards-profile-input {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 48px;
+    padding: 6px 12px;
+    border: 1px solid #9e9a94;
+    border-radius: 8px;
+    background: #f3f1ed;
+    color: #3d352e;
+    font: inherit;
+    font-size: 20px;
+    text-align: center;
+}
+
+.rewards-profile-dialog .rewards-profile-input:focus-visible {
+    /*outline: 2px solid #6b635b;*/
+    /*outline-offset: 2px;*/
+    outline: 3px solid #1a5fd0;
+    outline-offset: 2px;
+}
+
+.rewards-profile-dialog .rewards-profile-support {
+    margin: 0;
+    color: #595048;
+    font-size: 14px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.rewards-profile-dialog .rewards-profile-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+.rewards-profile-dialog .rewards-profile-submit {
+    min-width: 160px;
+    padding: 12px 24px;
+    border: 1px solid #6b635b;
+    border-radius: 8px;
+    background: #c4c1bc;
+    color: #2b2623;
+    font: inherit;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+}
+
+.rewards-profile-dialog .rewards-profile-submit:hover {
+    background: #b0aca6;
+}
+
+.rewards-profile-dialog .rewards-profile-submit:focus-visible {
+    outline: 3px solid #1a5fd0;
+    outline-offset: 2px;
+}
+
+.rewards-profile-dialog .rewards-profile-delete {
+    background: #fff;
+}
+
+.rewards-profile-dialog .rewards-profile-error {
+    max-width: 100%;
+    margin: 0;
+    color: #b3261e;
+    font-size: 16px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.rewards-profile-dialog .rewards-profile-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.rewards-profile-dialog .rewards-profile-close:focus-visible {
+    outline: 3px solid #1a5fd0;
+    outline-offset: 2px;
+}
+
+.rewards-profile-dialog .rewards-profile-close img {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+@media (max-width: 600px) {
+    .rewards-profile-dialog {
+        gap: 20px;
+        padding: 56px 24px 28px;
+    }
+
+    .rewards-profile-dialog .rewards-profile-fields {
+        gap: 16px;
+    }
+}

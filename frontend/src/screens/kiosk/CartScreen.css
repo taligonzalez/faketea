@@ -1,0 +1,186 @@
+/* Fills the window; --u is one design pixel (1440x1024 design) scaled to the window. */
+.cart-screen{
+    --u: min(100vw / 1440, 100vh / 1024);
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    row-gap: 2.2vh;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    padding: 2.4vh 3.5vw 4.5vh 3.3vw;
+    background: var(--kiosk-light);
+    overflow: hidden;
+}.cart-title{
+    margin: 0;
+    text-align: center;
+    font-family: var(--kiosk-heading-font);
+    font-weight: 400;
+    font-size: calc(64 * var(--u) * var(--kiosk-fs, 1));
+    line-height: 1.2;
+    letter-spacing: calc(-1.28 * var(--u));
+    color: var(--kiosk-dark);
+}.cart-list{
+    justify-self: center;
+    width: 75.3vw;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+    /* small padding so the card shadows aren't clipped by the scroll area */
+    padding: calc(8 * var(--u)) calc(12 * var(--u));
+    overflow-x: hidden;
+    overflow-y: auto;
+}.cart-item{
+    display: flex;
+    align-items: center;
+    gap: 3.8%;
+}.cart-row{
+    flex: none;
+    width: 77%;
+    height: 14.3vh;
+    display: grid;
+    grid-template-columns: 105fr 479fr 155fr;
+    grid-template-rows: 34fr 66fr;
+    gap: 11% 2%;
+    padding: 0.9vh 1.6%;
+    border: 2px solid var(--kiosk-dark);
+    overflow: hidden;
+}.cart-box{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--kiosk-dark);
+    overflow: hidden;
+}.cart-box p{
+    margin: 0;
+    text-align: center;
+    font-family: var(--kiosk-font);
+    font-weight: 400;
+    font-size: calc(20 * var(--u) * var(--kiosk-fs, 1));
+    line-height: 1.2;
+    letter-spacing: calc(-0.4 * var(--u));
+    color: var(--kiosk-dark);
+    white-space: nowrap;
+}.cart-thumb{
+    grid-column: 1;
+    grid-row: 1 / 3;
+}.cart-name{
+    grid-column: 2;
+    grid-row: 1;
+}.cart-desc{
+    grid-column: 2;
+    grid-row: 2;
+}.cart-price{
+    grid-column: 3;
+    grid-row: 2;
+}.cart-stick{
+    position: absolute;
+    left: 44.8%;
+    top: 12%;
+    width: 7.6%;
+    height: 30%;
+    border: 2px solid var(--kiosk-dark);
+    background: var(--kiosk-dark);
+}.cart-cup{
+    position: absolute;
+    left: 21.1%;
+    top: 34.6%;
+    width: 55%;
+    height: 55.8%;
+    display: block;
+}.cart-x{
+    flex: none;
+    width: 4.9vw;
+    height: 5.4vh;
+    padding: calc(12 * var(--u));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--kiosk-accent);
+    border: 1px solid var(--kiosk-dark);
+    border-radius: calc(8 * var(--u));
+    overflow: hidden;
+    cursor: pointer;
+    font-family: var(--kiosk-font);
+    font-size: calc(30 * var(--u) * var(--kiosk-fs, 1));
+    line-height: 1;
+    color: var(--kiosk-dark);
+    white-space: nowrap;
+}.cart-summary{
+    justify-self: center;
+    width: 75.3vw;
+    display: flex;
+    justify-content: flex-end;
+    padding: 0 calc(28 * var(--u));
+}.cart-total{
+    margin: 0;
+    font-family: var(--kiosk-font);
+    font-weight: 400;
+    font-size: calc(32 * var(--u) * var(--kiosk-fs, 1));
+    line-height: 1.2;
+    color: var(--kiosk-muted);
+}.cart-total strong{
+    margin-left: calc(8 * var(--u));
+    font-weight: 400;
+    font-size: calc(44 * var(--u) * var(--kiosk-fs, 1));
+    color: var(--kiosk-dark);
+}.cart-actions{
+    display: flex;
+    justify-content: space-between;
+}.cart-link{
+    width: 19.7vw;
+    height: 10.2vh;
+    padding: calc(12 * var(--u));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--kiosk-dark);
+    border: 1px solid var(--kiosk-dark);
+    border-radius: calc(8 * var(--u));
+    overflow: hidden;
+    cursor: pointer;
+    font-family: var(--kiosk-font);
+    font-size: calc(30 * var(--u) * var(--kiosk-fs, 1));
+    line-height: 1;
+    color: var(--kiosk-light);
+    white-space: nowrap;
+}
+
+/* Theme the shared DrinkCard for the kiosk cart */
+.cart-screen .drink-card {
+    --dc-text: var(--kiosk-dark);
+    --dc-muted: var(--kiosk-muted);
+    --dc-shadow: rgba(70, 63, 58, 0.12);
+}
+/* Chewy only ships in one weight and already reads as bold, so it stays at 400 */
+.cart-screen .drink-card-name,
+.cart-screen .drink-card-price {
+    font-family: var(--kiosk-font);
+    font-weight: 400;
+}
+/* Back is the secondary action: outlined. Checkout is primary: wider and in the accent color */
+.cart-screen .cart-back {
+    background: transparent;
+    color: var(--kiosk-dark);
+    border: 2px solid var(--kiosk-dark);
+}
+.cart-screen .cart-back:focus-visible {
+    outline: 3px solid #1a5fd0;
+    outline-offset: 2px;
+}
+.cart-screen .cart-checkout {
+    width: 30vw;
+    background: var(--kiosk-accent);
+    border: 2px solid var(--kiosk-accent);
+    color: var(--kiosk-dark);
+}
+.cart-screen .cart-checkout:focus-visible {
+    outline: 3px solid #1a5fd0;
+    outline-offset: 2px;
+}
+.cart-link:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
