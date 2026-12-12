@@ -3,7 +3,7 @@
 
 ## Description
 FakeTea POS Web Application for Project 3 of CSCE 331 
-
+<br>
 
 This program is a Point Of Sales (POS) web application for a fictional boba tea shop called FakeTea. I worked on a team of 5 total full-stack software developers for this project.
 
@@ -11,6 +11,7 @@ The system has 4 main interfaces: Kiosk, Cashier, Manager, and Kitchen. This sys
 
 > [!NOTE]
 >The website was hosted on Render but is currently unavailable. A demo video of the project is available in the repository.
+
 
 ## Background
 For this project, we were required to accommodate 3 accessibility personas. Our accessibility personas were:
@@ -49,8 +50,9 @@ During the project, my role was as a Full-Stack Software Developer, and listed b
 
 ## Installation
 - [Node.js Installation](https://nodejs.org/en/download/)
+<br>
 
-Run these commands in the terminal to run the program
+Run these commands in the terminal to run the program:
 ```
 npm install         \\ or npm i
 npm run dev
